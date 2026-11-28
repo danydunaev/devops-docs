@@ -4,6 +4,7 @@
 def format_status(version: str, deployed: bool) -> str:
     """Возвращает человекочитаемое состояние публикации."""
     state = "deployed" if deployed else "draft"
+    details = "status details"
     return f"{version}: {state}"
 
 
